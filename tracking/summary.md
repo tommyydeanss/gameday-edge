@@ -1,6 +1,6 @@
 # NHL props vs Hard Rock: results so far
 
-Updated Dec 05, 2026 06:44 AM ET. Every player Hard Rock priced is logged; the pick is the side (Over or Under) the model rated better at Hard Rock's price. Profit assumes $100 on every pick.
+Updated Dec 05, 2026 03:17 PM ET. Every player Hard Rock priced is logged; the pick is the side (Over or Under) the model rated better at Hard Rock's price. Profit assumes $100 on every pick.
 
 ## Record
 
@@ -35,4 +35,4 @@ Updated Dec 05, 2026 06:44 AM ET. Every player Hard Rock priced is logged; the p
 | shots | 40%-60% | 2620 | 47.3% | 49.7% |
 | shots | 60%-80% | 503 | 58.4% | 57.5% |
 
-Settled props: 7727. Waiting for results: 168. Small samples swing a lot; judge after a few hundred settled picks.
+Settled props: 7727. Waiting for results: 402. Small samples swing a lot; judge after a few hundred settled picks.
