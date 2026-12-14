@@ -1,39 +1,39 @@
 # NHL props vs Hard Rock: results so far
 
-Updated Dec 13, 2026 04:15 PM ET. Every player Hard Rock priced is logged; the pick is the side (Over or Under) the model rated better at Hard Rock's price. Profit assumes $100 on every pick.
+Updated Dec 14, 2026 08:41 AM ET. Every player Hard Rock priced is logged; the pick is the side (Over or Under) the model rated better at Hard Rock's price. Profit assumes $100 on every pick.
 
 ## Record
 
 | Group | Picks | W-L | Win % | Profit ($100 each) | ROI |
 |---|---|---|---|---|---|
-| All | 8525 | 4293-4232 | 50.4% | -48,778 | -5.7% |
-| Points | 4404 | 2142-2262 | 48.6% | -31,784 | -7.2% |
-| Shots | 4121 | 2151-1970 | 52.2% | -16,994 | -4.1% |
-| Over picks | 4439 | 2090-2349 | 47.1% | -34,490 | -7.8% |
-| Under picks | 4086 | 2203-1883 | 53.9% | -14,288 | -3.5% |
+| All | 8598 | 4333-4265 | 50.4% | -48,631 | -5.7% |
+| Points | 4443 | 2168-2275 | 48.8% | -30,684 | -6.9% |
+| Shots | 4155 | 2165-1990 | 52.1% | -17,947 | -4.3% |
+| Over picks | 4464 | 2105-2359 | 47.2% | -33,999 | -7.6% |
+| Under picks | 4134 | 2228-1906 | 53.9% | -14,632 | -3.5% |
 
 ## By model edge
 
 | Group | Picks | W-L | Win % | Profit ($100 each) | ROI |
 |---|---|---|---|---|---|
-| Negative edge | 4614 | 2334-2280 | 50.6% | -35,537 | -7.7% |
-| 0-3% | 2256 | 1109-1147 | 49.2% | -11,668 | -5.2% |
-| 3-6% (value plays) | 1033 | 516-517 | 50.0% | -3,606 | -3.5% |
-| 6-10% | 432 | 234-198 | 54.2% | +1,569 | +3.6% |
-| 10%+ | 190 | 100-90 | 52.6% | +464 | +2.4% |
+| Negative edge | 4655 | 2360-2295 | 50.7% | -34,677 | -7.4% |
+| 0-3% | 2278 | 1120-1158 | 49.2% | -11,868 | -5.2% |
+| 3-6% (value plays) | 1039 | 518-521 | 49.9% | -3,879 | -3.7% |
+| 6-10% | 433 | 234-199 | 54.0% | +1,469 | +3.4% |
+| 10%+ | 193 | 101-92 | 52.3% | +324 | +1.7% |
 
 ## Calibration (does 'X% chance' happen X% of the time?)
 
 | Market | Model chance of Over | Props | Actual Over rate | Hard Rock no-vig |
 |---|---|---|---|---|
 | points | 0%-20% | 19 | 21.1% | 20.9% |
-| points | 20%-40% | 1216 | 34.1% | 36.2% |
-| points | 40%-60% | 2717 | 47.7% | 47.9% |
+| points | 20%-40% | 1228 | 34.1% | 36.2% |
+| points | 40%-60% | 2744 | 47.8% | 47.9% |
 | points | 60%-80% | 453 | 67.1% | 62.0% |
 | shots | 0%-20% | 9 | 22.2% | 45.3% |
-| shots | 20%-40% | 726 | 39.7% | 43.0% |
-| shots | 40%-60% | 2842 | 47.4% | 49.8% |
-| shots | 60%-80% | 542 | 58.9% | 57.5% |
+| shots | 20%-40% | 737 | 40.0% | 43.0% |
+| shots | 40%-60% | 2861 | 47.4% | 49.8% |
+| shots | 60%-80% | 546 | 59.0% | 57.5% |
 | shots | 80%-100% | 2 | 0.0% | 51.2% |
 
-Settled props: 8525. Waiting for results: 630. Small samples swing a lot; judge after a few hundred settled picks.
+Settled props: 8598. Waiting for results: 557. Small samples swing a lot; judge after a few hundred settled picks.
