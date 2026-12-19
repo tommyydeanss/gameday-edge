@@ -1,6 +1,6 @@
 # NHL props vs Hard Rock: results so far
 
-Updated Dec 19, 2026 11:53 AM ET. Every player Hard Rock priced is logged; the pick is the side (Over or Under) the model rated better at Hard Rock's price. Profit assumes $100 on every pick.
+Updated Dec 19, 2026 04:07 PM ET. Every player Hard Rock priced is logged; the pick is the side (Over or Under) the model rated better at Hard Rock's price. Profit assumes $100 on every pick.
 
 ## Record
 
